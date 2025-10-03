@@ -1,0 +1,25 @@
+{%extends 'base.html'%}
+
+{%block main_block%}
+  <div class="container">
+        <div class="row py-5">
+            <div class="col-3"></div>
+            <div class="col-8 border border-rounded shadow">
+
+                  <form action="" method="post">
+                    <h1 class="text-center fw-bold">edit cast</h1>
+                    {%csrf_token%}
+                    {{form}}
+
+                    <button type="submit" class="form-control  btn btn-success">Add Cast</button>
+
+                </form>
+                <br>
+              
+
+            </div>
+            <div class="col-3"></div>
+        </div>
+    </div>
+
+{%endblock%}

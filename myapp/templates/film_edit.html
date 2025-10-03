@@ -1,0 +1,58 @@
+{%extends 'base.html'%}
+
+{%block main_block%}
+  <div class="container">
+        <div class="row">
+            <div class="col-3"></div>
+            <div class="col-6 border border-rounded shadow">
+                <div class="mb-3">
+                    <form action="" method="post">
+                        {%csrf_token%}
+
+                        <h1 class="fw-bold text-center my-3">Edit Film</h1>
+
+                       <div class="mb-3">
+
+                        <label for="">Title</label>
+                        <input type="text" value="{{film.title}}" name="title" class="form-control">
+
+                       </div>
+                       <div class="mb-3">
+
+                         <label for="">Year</label>
+                         <input type="text" value="{{film.year}}" name="year" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Genre</label>
+                         <input type="text" value="{{film.genre}}" name="genre" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Directer</label>
+                         <input type="text" value="{{film.directer}}" name="directer" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Tags</label>
+                         <input type="text" value="{{film.tags}}" name="tags" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Songs</label>
+                         <input type="text" value="{{film.songs}}" name="songs" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Language</label>
+                         <input type="text" value="{{film.language}}" name="language" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Is Trending</label>
+                         <input type="text" value="{{film.is_trending}}" name="is_trending" class="form-control"> 
+                       </div>
+                       <div class="mb-3">
+                         <button type="submit" class="form-control btn btn-success">Edit</button>
+                       </div>
+                    </form>
+                </div>
+            </div>
+            <div class="col-3"></div>
+    </div>
+
+{%endblock%}

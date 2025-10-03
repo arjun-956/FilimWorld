@@ -1,0 +1,59 @@
+{%extends 'base.html'%}
+
+{%block main_block%}
+
+  <div class="container">
+        <div class="row">
+            <div class="col-3"></div>
+            <div class="col-6 border border-rounded shadow">
+                <div class="mb-3">
+                    <form action="" method="post">
+                        {%csrf_token%}
+
+                        <h1 align="center">Create Films</h1>
+
+                       <div class="mb-3">
+
+                        <label for="">Title</label>
+                        <input type="text" name="title_box" class="form-control">
+
+                       </div>
+                       <div class="mb-3">
+
+                         <label for="">Year</label>
+                         <input type="text" name="year_box" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Genre</label>
+                         <input type="text" name="genre_box" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Directer</label>
+                         <input type="text" name="direc_box" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Tags</label>
+                         <input type="text" name="tag_box" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Songs</label>
+                         <input type="text" name="songs_box" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Language</label>
+                         <input type="text" name="lang_box" class="form-control">
+                       </div>
+                       <div class="mb-3">
+                         <label for="">Is Trending</label>
+                         <input type="text" name="trend_box" class="form-control"> 
+                       </div>
+                       <div class="mb-3">
+                         <button type="submit" class="form-control btn btn-success">Add</button>
+                       </div>
+                    </form>
+                </div>
+            </div>
+            <div class="col-3"></div>
+    </div>
+
+{%endblock%}

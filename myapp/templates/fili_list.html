@@ -1,0 +1,59 @@
+{%extends 'base.html'%}
+
+{%block main_block%}
+ <div class="container">
+        <div class="row">
+            <h1 align="center">films List</h1>
+            <div class="col-3"></div>
+            <div class="col-8">
+                <table class="table table-dark table-striped center">
+            
+
+                   <tr>
+                    <th>Title</th>
+                    <th>Year</th>
+                    <th>Genre</th>
+                    <th>Directer</th>
+                    <th>Tags</th>
+                    <th>Songs</th>
+                    <th>Language</th>
+                    <th>Is trending</th>
+                    <th>Action</th>
+                    <th>Delete</th>
+                    <th>Edit</th>
+                   </tr>
+                   {%for f in films%}
+                   <tr>
+                    <td>{{f.title}}</td>
+                    <td>{{f.year}}</td>
+                    <td>{{f.genre}}</td>
+                    <td>{{f.directer}}</td>
+                    <td>{{f.tags}}</td>
+                    <td>{{f.songs}}</td>
+                    <td>{{f.language}}</td>
+                    <td>{{f.is_trending}}</td>
+                    <td>
+                        <a href="{%url 'flm-info' f.id  %}" class=" btn btn-outline-info">view</a>
+                    </td>
+                    <td>
+
+                        <a href="{%url 'flm-delete' f.id%}" class="btn btn-outline-danger">remove</a>
+                       
+            
+                    </td>
+                    
+                    <td>
+                        <a href="{%url 'flm-update' f.id%}" class="btn btn-outline-warning">add</a>
+                    </td>
+
+                   
+                   </tr>
+
+                   {%endfor%}
+                </table>
+            </div>
+            <div class="col-3"></div>
+        </div>
+    </div>
+
+{%endblock%}
